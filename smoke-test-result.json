@@ -1,7 +1,7 @@
 {
   "result": "PASS",
-  "testedCommit": "9368519aa4be351796d97619edfc755a2482f667",
-  "testedAt": "2026-12-01T16:53:04.706Z",
+  "testedCommit": "9607ce8fa3c0940ffe1c2da7ce6cb5d28d418b39",
+  "testedAt": "2026-12-17T15:20:40.860Z",
   "publicBooks": [
     "the-enchanted-april",
     "herland",
@@ -52,6 +52,7 @@
     "the-railway-children",
     "heidi",
     "the-scarlet-pimpernel",
-    "the-wars-of-jehovah"
+    "the-wars-of-jehovah",
+    "the-gospel-according-to-matthew"
   ]
 }
