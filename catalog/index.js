@@ -4,7 +4,7 @@
  * Book content remains in books/*.js and is loaded only when a reader opens a title.
  */
 
-export const CATALOG_VERSION = 15;
+export const CATALOG_VERSION = 16;
 
 export const CATALOG_STATUS = Object.freeze({
   PUBLISHED: "PUBLISHED",
@@ -72,6 +72,7 @@ export const CATALOG = Object.freeze([
   { id:"the-wars-of-jehovah", title:"THE WARS OF JEHOVAH, IN HEAVEN, EARTH, AND HELL", author:"Thomas Hawkins", category:"Epic Poetry", translator:"", targetMinutes:15, targetWords:2700, status:"CONTENT_REVIEW", visibility:"PUBLIC", fullBookReady:true, sourceRepo:"Internet Archive / Library of Congress", sourceEbookId:"warsofjehovahinh00hawk", sourceUrl:"https://archive.org/details/warsofjehovahinh00hawk", rightsStatus:"PUBLIC_DOMAIN_UK_IRELAND", bookSource:"books/the-wars-of-jehovah.js" },
   { id:"the-gospel-according-to-matthew", title:"THE GOSPEL ACCORDING TO MATTHEW", author:"Traditional attribution: Matthew", category:"Christianity", translator:"World English Bible translation team", targetMinutes:15, targetWords:2700, status:"PUBLISHED", visibility:"PUBLIC", fullBookReady:true, sourceRepo:"eBible.org / World English Bible", sourceUrl:"https://ebible.org/eng-webbe/MAT.htm", rightsStatus:"PUBLIC_DOMAIN", bookSource:"books/the-gospel-according-to-matthew.js" },
   { id:"the-gospel-according-to-mark", title:"THE GOSPEL ACCORDING TO MARK", author:"Traditional attribution: Mark", category:"Christianity", translator:"World English Bible translation team", targetMinutes:15, targetWords:2700, status:"PUBLISHED", visibility:"PUBLIC", fullBookReady:true, sourceRepo:"eBible.org / World English Bible", sourceUrl:"https://ebible.org/eng-webbe/MRK.htm", rightsStatus:"PUBLIC_DOMAIN", bookSource:"books/the-gospel-according-to-mark.js" },
+  { id:"the-gospel-according-to-luke", title:"THE GOSPEL ACCORDING TO LUKE", author:"Traditional attribution: Luke", category:"Christianity", translator:"World English Bible translation team", targetMinutes:15, targetWords:2700, status:"PUBLISHED", visibility:"PUBLIC", fullBookReady:true, sourceRepo:"eBible.org / World English Bible British Edition", sourceUrl:"https://ebible.org/eng-webbe/LUK.htm", rightsStatus:"PUBLIC_DOMAIN", bookSource:"books/the-gospel-according-to-luke.js" },
 ]);
 export function findCatalogBook(id) {
   return CATALOG.find(book => book.id === id) || null;

@@ -1,0 +1,23 @@
+window.BOOK_READ = {
+  title: "The Gospel According to Luke",
+  author: "Traditional attribution: Luke",
+  category: "Christianity",
+  tradition: "New Testament",
+  difficulty: "SCRIPTURE",
+  targetMinutes: 15,
+  targetWords: 2700,
+  fifteenMinuteStartMarker: "CHAPTER 1",
+  readerSourceStatus: "SOURCE_READY",
+  fullBookReady: true,
+  fullTextSourceType: "COMPLETE_EXTERNAL_SOURCE_ASSET",
+  fullTextSourceVerified: true,
+  fullTextSourceVerification: "Complete 24-chapter Luke text with 1,151 numbered verses. All chapter and verse sequences were checked. Sample passages from chapters 1, 12 and 24 were compared with the official eBible.org World English Bible British Edition pages. This records automated completeness and source spot-checks; it does not claim a human line-by-line proofread.",
+  sourceEdition: "World English Bible British Edition with Deuterocanon (WEBBE)",
+  sourceTranslator: "World English Bible translation team",
+  sourceNote: "The 15-minute reader begins at Chapter 1. FULL BOOK contains all 24 chapters of Luke from the public-domain WEBBE text. Translation wording and verse numbering are retained; editorial section headings are not inserted.",
+  sourceUrl: "https://ebible.org/eng-webbe/LUK.htm",
+  fullTextUrl: "./fulltext/gospel-according-to-luke.txt",
+  gameMode: "classic",
+  gameTitle: "THE GOSPEL ACCORDING TO LUKE",
+  gameDNA: ["gospel","birth","parables","teachings","mercy","disciples","resurrection"]
+};
