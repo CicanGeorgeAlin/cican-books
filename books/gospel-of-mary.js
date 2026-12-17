@@ -1,0 +1,23 @@
+window.BOOK_READ = {
+  title: "The Gospel According to Mary",
+  author: "Unknown; traditionally associated with Mary Magdalene",
+  category: "Christianity",
+  tradition: "Extracanonical early Christian literature",
+  difficulty: "SCRIPTURE",
+  targetMinutes: 5,
+  targetWords: 900,
+  fifteenMinuteStartMarker: "CHAPTER / SECTION: AN ETERNAL PERSPECTIVE",
+  readerSourceStatus: "SOURCE_READY",
+  fullBookReady: true,
+  fullTextSourceType: "COMPLETE_SURVIVING_TEXT_ASSET",
+  fullTextSourceVerified: true,
+  fullTextSourceVerification: "The asset contains the complete surviving text represented in the Coptic Berlin Codex witness, with manuscript page numbering and explicit markers for the lost pages 1–6 and 11–14. No missing content has been reconstructed. Translation provenance and public-domain dedication are recorded by the source edition. Automated structural check only; no human line-by-line proofread is claimed.",
+  sourceEdition: "Mark M. Mattison translation from the Coptic Berlin Codex",
+  sourceTranslator: "Mark M. Mattison",
+  sourceNote: "This is the complete surviving text, not a complete reconstruction of the ancient work. Berlin Codex 8502 pages 1–6 and 11–14 are lost. Two Greek fragments are known but do not fill those gaps. The text is not part of the Nag Hammadi codices.",
+  sourceUrl: "https://thejesusarchive.com/gospels/gospel-of-mary",
+  fullTextUrl: "./fulltext/gospel-of-mary.txt",
+  gameMode: "classic",
+  gameTitle: "THE GOSPEL ACCORDING TO MARY",
+  gameDNA: ["mary","vision","soul","knowledge","peace","wisdom","authority"]
+};
