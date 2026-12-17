@@ -1,7 +1,7 @@
 {
   "result": "PASS",
-  "testedCommit": "2727910aa21a2732c602ae44a5955e9110dc18cd",
-  "testedAt": "2026-12-17T15:32:46.098Z",
+  "testedCommit": "4ec607a027afde97e9dfa80f193dbd2e67ef27cc",
+  "testedAt": "2026-12-17T15:39:55.500Z",
   "publicBooks": [
     "the-enchanted-april",
     "herland",
@@ -54,6 +54,7 @@
     "the-scarlet-pimpernel",
     "the-wars-of-jehovah",
     "the-gospel-according-to-matthew",
-    "the-gospel-according-to-mark"
+    "the-gospel-according-to-mark",
+    "the-gospel-according-to-luke"
   ]
 }
