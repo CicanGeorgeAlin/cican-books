@@ -1,0 +1,23 @@
+window.BOOK_READ = {
+  title: "The Gospel According to Matthew",
+  author: "Traditional attribution: Matthew",
+  category: "Christianity",
+  tradition: "New Testament",
+  difficulty: "SCRIPTURE",
+  targetMinutes: 15,
+  targetWords: 2700,
+  fifteenMinuteStartMarker: "CHAPTER 1",
+  readerSourceStatus: "SOURCE_READY",
+  fullBookReady: true,
+  fullTextSourceType: "COMPLETE_EXTERNAL_SOURCE_ASSET",
+  fullTextSourceVerified: true,
+  fullTextSourceVerification: "Complete 28-chapter Matthew text, 1,071 verses, checked against the World English Bible British Edition with Deuterocanon (WEBBE) structured source.",
+  sourceEdition: "World English Bible British Edition with Deuterocanon (WEBBE)",
+  sourceTranslator: "World English Bible translation team",
+  sourceNote: "The 15-minute reader begins at Chapter 1. FULL BOOK contains all 28 chapters of Matthew from the public-domain WEBBE text. The translation wording is preserved; chapter headings and verse numbering are retained.",
+  sourceUrl: "https://ebible.org/eng-webbe/MAT.htm",
+  fullTextUrl: "./fulltext/gospel-according-to-matthew.txt",
+  gameMode: "classic",
+  gameTitle: "THE GOSPEL ACCORDING TO MATTHEW",
+  gameDNA: ["gospel","teaching","parable","kingdom","disciples","faith","resurrection"]
+};
