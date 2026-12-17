@@ -30,14 +30,18 @@
         {
           "id": "the-gospel-according-to-luke",
           "title": "The Gospel According to Luke",
-          "status": "NEXT_IN_SEQUENCE",
+          "status": "PUBLISHED",
           "sourceLead": "World English Bible British Edition with Deuterocanon; official eBible.org chapter collection",
-          "sourceUrl": "https://ebible.org/eng-webbe/LUK.htm"
+          "sourceUrl": "https://ebible.org/eng-webbe/LUK.htm",
+          "sitePath": "books/the-gospel-according-to-luke.js"
         },
         {
           "id": "the-gospel-according-to-john",
           "title": "The Gospel According to John",
-          "status": "QUEUED"
+          "status": "PUBLISHED",
+          "sitePath": "books/the-gospel-according-to-john.js",
+          "sourceEdition": "World English Bible British Edition with Deuterocanon (WEBBE)",
+          "sourceUrl": "https://ebible.org/eng-webbe/JHN.htm"
         }
       ]
     },
@@ -134,8 +138,6 @@
     }
   ],
   "currentSequence": [
-    "the-gospel-according-to-luke",
-    "the-gospel-according-to-john",
     "gospel-of-mary",
     "gospel-of-thomas",
     "gospel-of-philip",

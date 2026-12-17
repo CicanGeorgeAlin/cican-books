@@ -1,0 +1,23 @@
+window.BOOK_READ = {
+  title: "The Gospel According to John",
+  author: "Traditional attribution: John",
+  category: "Christianity",
+  tradition: "New Testament",
+  difficulty: "SCRIPTURE",
+  targetMinutes: 15,
+  targetWords: 2700,
+  fifteenMinuteStartMarker: "CHAPTER 1",
+  readerSourceStatus: "SOURCE_READY",
+  fullBookReady: true,
+  fullTextSourceType: "COMPLETE_EXTERNAL_SOURCE_ASSET",
+  fullTextSourceVerified: true,
+  fullTextSourceVerification: "Complete 21-chapter John text with 879 numbered verses. All chapter and verse sequences were checked. The source is the eBible.org World English Bible British Edition with Deuterocanon, identified as public domain by its publisher. This records automated completeness and source provenance; it does not claim a human line-by-line proofread.",
+  sourceEdition: "World English Bible British Edition with Deuterocanon (WEBBE)",
+  sourceTranslator: "World English Bible translation team",
+  sourceNote: "The 15-minute reader begins at Chapter 1. FULL BOOK contains all 21 chapters of John from the public-domain WEBBE text. Translation wording and verse numbering are retained; editorial section headings and translator footnotes are not included.",
+  sourceUrl: "https://ebible.org/eng-webbe/JHN.htm",
+  fullTextUrl: "./fulltext/gospel-according-to-john.txt",
+  gameMode: "classic",
+  gameTitle: "THE GOSPEL ACCORDING TO JOHN",
+  gameDNA: ["gospel","word","light","life","signs","belief","resurrection"]
+};
