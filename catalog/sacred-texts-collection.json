@@ -52,8 +52,12 @@
         {
           "id": "gospel-of-mary",
           "title": "Gospel of Mary",
-          "status": "QUEUED",
-          "notes": "Identify manuscript witnesses and a lawful complete English translation."
+          "status": "PUBLISHED",
+          "notes": "Complete surviving text only: Berlin Codex 8502 pages 1–6 and 11–14 are lost. Two Greek fragments are known but do not restore the gaps. Preserve explicit lacunae; do not reconstruct missing passages.",
+          "sitePath": "books/gospel-of-mary.js",
+          "sourceEdition": "Mark M. Mattison translation from the Coptic Berlin Codex",
+          "sourceUrl": "https://gospels.net/mary",
+          "rightsStatus": "PUBLIC_DOMAIN_TRANSLATION"
         },
         {
           "id": "gospel-of-thomas",
@@ -138,7 +142,6 @@
     }
   ],
   "currentSequence": [
-    "gospel-of-mary",
     "gospel-of-thomas",
     "gospel-of-philip",
     "gospel-of-judas",
