@@ -1,4 +1,4 @@
-const CACHE_NAME = "cican-books-v61";
+const CACHE_NAME = "cican-books-v62";
 self.addEventListener("install", event => self.skipWaiting());
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {

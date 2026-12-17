@@ -1,0 +1,23 @@
+window.BOOK_READ = {
+  title: "The Gospel According to Mark",
+  author: "Traditional attribution: Mark",
+  category: "Christianity",
+  tradition: "New Testament",
+  difficulty: "SCRIPTURE",
+  targetMinutes: 15,
+  targetWords: 2700,
+  fifteenMinuteStartMarker: "CHAPTER 1",
+  readerSourceStatus: "SOURCE_READY",
+  fullBookReady: true,
+  fullTextSourceType: "COMPLETE_EXTERNAL_SOURCE_ASSET",
+  fullTextSourceVerified: true,
+  fullTextSourceVerification: "Complete 16-chapter Mark text, 678 verses, checked against the World English Bible British Edition with Deuterocanon (WEBBE) structured source.",
+  sourceEdition: "World English Bible British Edition with Deuterocanon (WEBBE)",
+  sourceTranslator: "World English Bible translation team",
+  sourceNote: "The 15-minute reader begins at Chapter 1. FULL BOOK contains all 16 chapters of Mark from the public-domain WEBBE text. The translation wording is preserved; chapter headings and verse numbering are retained.",
+  sourceUrl: "https://ebible.org/eng-webbe/MRK.htm",
+  fullTextUrl: "./fulltext/gospel-according-to-mark.txt",
+  gameMode: "classic",
+  gameTitle: "THE GOSPEL ACCORDING TO MARK",
+  gameDNA: ["gospel","teaching","miracles","disciples","faith","service","resurrection"]
+};
