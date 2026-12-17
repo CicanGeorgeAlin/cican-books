@@ -1,0 +1,154 @@
+{
+  "collectionId": "cican-sacred-texts",
+  "title": "CICAN Sacred Texts Collection",
+  "mission": "A source-led library of religious, spiritual, philosophical and historical sacred literature across traditions. Each work is catalogued separately with its text, tradition, historical context, edition, translator, source provenance and rights status clearly identified.",
+  "editorialRules": [
+    "Do not present disputed authorship, dating, canon status or historical claims as settled facts.",
+    "Keep canonical scriptures, extracanonical works, manuscript collections and modern spiritual works clearly distinguished.",
+    "Treat every translation and edition as a separate rights-bearing text; the antiquity of an underlying work does not make a modern translation public domain.",
+    "Publish complete texts only after source, completeness, territorial rights and reader QA checks pass.",
+    "Do not fabricate human review, permissions or legal attestations.",
+    "Where a title is ambiguous, identify the exact work and manuscript tradition before acquisition."
+  ],
+  "priorityTracks": [
+    {
+      "id": "canonical-gospels",
+      "title": "Four canonical Gospels",
+      "items": [
+        {
+          "id": "the-gospel-according-to-matthew",
+          "title": "The Gospel According to Matthew",
+          "status": "PUBLISHED",
+          "sitePath": "books/the-gospel-according-to-matthew.js"
+        },
+        {
+          "id": "the-gospel-according-to-mark",
+          "title": "The Gospel According to Mark",
+          "status": "PUBLISHED",
+          "sitePath": "books/the-gospel-according-to-mark.js"
+        },
+        {
+          "id": "the-gospel-according-to-luke",
+          "title": "The Gospel According to Luke",
+          "status": "NEXT_IN_SEQUENCE",
+          "sourceLead": "World English Bible British Edition with Deuterocanon; official eBible.org chapter collection",
+          "sourceUrl": "https://ebible.org/eng-webbe/LUK.htm"
+        },
+        {
+          "id": "the-gospel-according-to-john",
+          "title": "The Gospel According to John",
+          "status": "QUEUED"
+        }
+      ]
+    },
+    {
+      "id": "noncanonical-gospels",
+      "title": "Non-canonical and extracanonical gospels",
+      "items": [
+        {
+          "id": "gospel-of-mary",
+          "title": "Gospel of Mary",
+          "status": "QUEUED",
+          "notes": "Identify manuscript witnesses and a lawful complete English translation."
+        },
+        {
+          "id": "gospel-of-thomas",
+          "title": "Gospel of Thomas",
+          "status": "QUEUED",
+          "notes": "Distinguish the Coptic Nag Hammadi witness and Greek fragments; identify translation used."
+        },
+        {
+          "id": "gospel-of-philip",
+          "title": "Gospel of Philip",
+          "status": "QUEUED"
+        },
+        {
+          "id": "gospel-of-judas",
+          "title": "Gospel of Judas",
+          "status": "QUEUED",
+          "notes": "Modern translations and editions may be protected; permission or an independently lawful text is required."
+        },
+        {
+          "id": "gospel-of-the-twelve-apostles",
+          "title": "Gospel of the Twelve Apostles",
+          "status": "IDENTITY_RESEARCH_REQUIRED",
+          "notes": "The title is used for more than one historical text; do not select a text until the exact work and manuscript tradition are identified."
+        }
+      ]
+    },
+    {
+      "id": "nag-hammadi-library",
+      "title": "Nag Hammadi Library",
+      "status": "QUEUED",
+      "notes": "Catalogue individual tractates and codices; distinguish the ancient Coptic manuscripts from modern editorial reconstructions and translations."
+    },
+    {
+      "id": "dead-sea-scrolls",
+      "title": "Dead Sea Scrolls",
+      "status": "QUEUED",
+      "notes": "Catalogue individual manuscripts and fragments; modern translations, photographs and scholarly editions require separate rights review."
+    },
+    {
+      "id": "egyptian-book-of-the-dead",
+      "title": "Egyptian Book of the Dead",
+      "status": "QUEUED",
+      "notes": "Identify the papyrus or recension and the exact translation; there is no single uniform ancient book text."
+    },
+    {
+      "id": "law-of-one",
+      "title": "The Law of One: The Ra Material",
+      "items": [
+        {
+          "id": "law-of-one-book-1",
+          "title": "The Law of One — Book I",
+          "status": "RIGHTS_RESEARCH_REQUIRED"
+        },
+        {
+          "id": "law-of-one-book-2",
+          "title": "The Law of One — Book II",
+          "status": "RIGHTS_RESEARCH_REQUIRED"
+        },
+        {
+          "id": "law-of-one-book-3",
+          "title": "The Law of One — Book III",
+          "status": "RIGHTS_RESEARCH_REQUIRED"
+        },
+        {
+          "id": "law-of-one-book-4",
+          "title": "The Law of One — Book IV",
+          "status": "RIGHTS_RESEARCH_REQUIRED"
+        },
+        {
+          "id": "law-of-one-book-5",
+          "title": "The Law of One — Book V",
+          "status": "RIGHTS_RESEARCH_REQUIRED"
+        }
+      ],
+      "notes": "Modern copyrighted work. Do not copy full text without permission or a verified lawful licence; investigate authorised reading links and rights-holder permissions."
+    },
+    {
+      "id": "wider-world-scriptures",
+      "title": "Wider world religious and philosophical texts",
+      "status": "EXPANSION_TRACK",
+      "notes": "Expand systematically across traditions and historical periods. Build a verified bibliography before adding titles; do not imply that any finite list exhausts all religious literature."
+    }
+  ],
+  "currentSequence": [
+    "the-gospel-according-to-luke",
+    "the-gospel-according-to-john",
+    "gospel-of-mary",
+    "gospel-of-thomas",
+    "gospel-of-philip",
+    "gospel-of-judas",
+    "gospel-of-the-twelve-apostles",
+    "nag-hammadi-library",
+    "dead-sea-scrolls",
+    "egyptian-book-of-the-dead",
+    "law-of-one-book-1",
+    "law-of-one-book-2",
+    "law-of-one-book-3",
+    "law-of-one-book-4",
+    "law-of-one-book-5"
+  ],
+  "updatedAt": "2026-12-17"
+}
