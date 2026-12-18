@@ -8,7 +8,7 @@ const read = p => fs.readFileSync(path.join(root,p),"utf8");
 const fail = [];
 const pass = [];
 const warn = [];
-const records = read("catalog/index.js").split("\n").filter(x => /^\\s*\\{ id:/.test(x)).map(line => ({
+const records = read("catalog/index.js").split("\n").filter(x => /^\s*\{ id:/.test(x)).map(line => ({
   id: line.match(/id:"([^"]+)"/)?.[1],
   title: line.match(/title:"([^"]+)"/)?.[1],
   author: line.match(/author:"([^"]+)"/)?.[1],
@@ -44,7 +44,7 @@ for (const r of records) {
     if (!book || book.title.toUpperCase()!==r.title || book.author!==r.author) throw new Error("Book metadata differs from catalogue");
     item.checks.metadata=true;
     if (!book.fullBookReady && r.fullBookReady) throw new Error("Catalogue claims complete book but reader source does not");
-    const textPath=book.fullTextUrl ? path.resolve(root,book.fullTextUrl.replace(/^\\.\\//,"")) : null;
+    const textPath=book.fullTextUrl ? path.resolve(root,book.fullTextUrl.replace(/^\.\//,"")) : null;
     let fullText=book.fullText;
     if (textPath) {
       if (!fs.existsSync(textPath)) throw new Error("Missing full-text asset: "+book.fullTextUrl);
@@ -53,7 +53,7 @@ for (const r of records) {
     } else item.checks.textAsset=!!fullText;
     if (typeof fullText!=="string" || fullText.trim().length<1000) throw new Error("No usable full text or text shorter than 1,000 characters");
     item.characters=fullText.length;
-    item.words=fullText.trim().split(/\\s+/).length;
+    item.words=fullText.trim().split(/\s+/).length;
     item.sha256=crypto.createHash("sha256").update(fullText,"utf8").digest("hex");
     item.checks.textLength=true;
     if (textHashes.has(item.sha256)) warn.push("Identical text hash: "+r.id+" and "+textHashes.get(item.sha256));
@@ -64,7 +64,7 @@ for (const r of records) {
   bookResults.push(item);
 }
 const sitemap=read("sitemap.xml");
-const urls=[...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(m=>m[1]);
+const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 const expected=["https://cicangeorgealin.github.io/cican-books/"];
 for (const r of publicBooks) expected.push("https://cicangeorgealin.github.io/cican-books/reader.html?book="+r.id);
 const missing=expected.filter(x=>!urls.includes(x));
