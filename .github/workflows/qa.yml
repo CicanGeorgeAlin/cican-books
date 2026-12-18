@@ -24,6 +24,14 @@ jobs:
         run: node --check qa/publish-verified-book.mjs
       - name: Run CICAN Books QA
         run: node qa/validate-cican-books.mjs
+      - name: Run comprehensive library audit V2
+        run: node qa/audit-library-v2.mjs
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: cican-books-audit-v2
+          path: artifacts/cican-books-audit-v2.json
+          if-no-files-found: error
       - name: Install Playwright
         run: npm install --no-save playwright@1.65.1
       - name: Install Chromium
